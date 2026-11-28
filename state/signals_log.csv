@@ -2480,3 +2480,4 @@ checked_utc,symbol,signal_candle_ist,mark,spread_pct,mins_to_expiry,alerted,reas
 2026-11-28 17:15:48,BTC-29NOV26-58800-P,28 Nov 22:45,86.0,,1124,False,late signal
 2026-11-28 17:15:48,BTC-29NOV26-59000-P,28 Nov 22:45,114.6,2.48,1124,True,
 2026-11-28 17:31:08,BTC-29NOV26-59200-P,28 Nov 23:00,188.0,1.63,1109,True,
+2026-11-28 17:45:50,BTC-29NOV26-59400-P,28 Nov 23:15,287.4,0.88,1094,True,
