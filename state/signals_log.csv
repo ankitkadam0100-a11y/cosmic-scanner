@@ -3014,3 +3014,4 @@ checked_utc,symbol,signal_candle_ist,mark,spread_pct,mins_to_expiry,alerted,reas
 2026-11-30 11:15:50,BTC-30NOV26-59800-P,30 Nov 16:45,136.2,,44,False,expires too soon
 2026-11-30 11:31:08,BTC-04DEC26-56500-P,30 Nov 17:00,390.3,1.29,5789,True,
 2026-11-30 11:31:08,BTC-25DEC26-53000-P,30 Nov 17:00,946.8,1.34,36029,True,
+2026-11-30 11:45:51,BTC-25DEC26-54000-P,30 Nov 17:15,1124.8,1.23,36014,True,
