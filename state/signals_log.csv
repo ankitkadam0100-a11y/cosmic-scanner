@@ -3392,3 +3392,4 @@ checked_utc,symbol,signal_candle_ist,mark,spread_pct,mins_to_expiry,alerted,reas
 2026-12-03 09:45:50,BTC-04DEC26-65000-C,03 Dec 15:15,1.9,,1574,False,price too low
 2026-12-03 19:01:27,BTC-11DEC26-65000-C,04 Dec 00:30,58.1,21.05,11099,False,spread too wide
 2026-12-03 19:15:52,BTC-11DEC26-64500-C,04 Dec 00:45,73.6,4.22,11084,True,
+2026-12-03 23:01:29,BTC-04DEC26-54000-P,04 Dec 04:30,927.5,1.2,779,True,
